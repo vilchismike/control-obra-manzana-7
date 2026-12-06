@@ -229,5 +229,12 @@
     "concepto": "Le doy a Pascual en Villas Paraiso Para Nomina Arqui",
     "monto": 20000,
     "cat": "Mano de obra"
+  },
+  {
+    "id": 30,
+    "fecha": "2026-12-04",
+    "concepto": "Rafa le lleva dinero al Arqui a Vilas paraiso",
+    "monto": 25000,
+    "cat": "Mano de obra"
   }
 ]
