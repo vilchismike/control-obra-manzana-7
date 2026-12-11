@@ -236,5 +236,12 @@
     "concepto": "Rafa le lleva dinero al Arqui a Vilas paraiso",
     "monto": 25000,
     "cat": "Mano de obra"
+  },
+  {
+    "id": 31,
+    "fecha": "2026-12-08",
+    "concepto": "RAFA Le entrego al Arqui atras de Sams",
+    "monto": 10000,
+    "cat": "Materiales"
   }
 ]
