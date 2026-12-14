@@ -250,5 +250,12 @@
     "concepto": "Compra de pisos en INTERCERAMIC",
     "monto": 53635.63,
     "cat": "Materiales"
+  },
+  {
+    "id": 33,
+    "fecha": "2026-12-12",
+    "concepto": "Rafa le lleva dinero al arqui",
+    "monto": 35000,
+    "cat": "Mano de obra"
   }
 ]
