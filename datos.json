@@ -243,5 +243,12 @@
     "concepto": "RAFA Le entrego al Arqui atras de Sams",
     "monto": 10000,
     "cat": "Materiales"
+  },
+  {
+    "id": 32,
+    "fecha": "2026-12-12",
+    "concepto": "Compra de pisos en INTERCERAMIC",
+    "monto": 53635.63,
+    "cat": "Materiales"
   }
 ]
