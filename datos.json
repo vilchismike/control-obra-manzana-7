@@ -257,5 +257,12 @@
     "concepto": "Rafa le lleva dinero al arqui",
     "monto": 35000,
     "cat": "Mano de obra"
+  },
+  {
+    "id": 34,
+    "fecha": "2026-12-12",
+    "concepto": "Pago Gigante Azulejos Baños",
+    "monto": 10260,
+    "cat": "Mano de obra"
   }
 ]
