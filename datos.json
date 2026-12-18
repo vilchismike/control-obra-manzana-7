@@ -271,5 +271,12 @@
     "concepto": "raf le lleva dinero a santa rita al Arqui",
     "monto": 9000,
     "cat": "Materiales"
+  },
+  {
+    "id": 36,
+    "fecha": "2026-12-14",
+    "concepto": "Rafa le compra material a Alex en JObs",
+    "monto": 15230.5,
+    "cat": "Materiales"
   }
 ]
