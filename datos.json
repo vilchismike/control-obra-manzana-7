@@ -264,5 +264,12 @@
     "concepto": "Pago Gigante Azulejos Baños",
     "monto": 10260,
     "cat": "Mano de obra"
+  },
+  {
+    "id": 35,
+    "fecha": "2026-12-14",
+    "concepto": "raf le lleva dinero a santa rita al Arqui",
+    "monto": 9000,
+    "cat": "Materiales"
   }
 ]
